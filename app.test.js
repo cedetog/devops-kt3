@@ -33,3 +33,8 @@ postgres('Подключение к сервисному PostgreSQL', async () =
     await db.end();
   }
 });
+
+test('Неизвестный маршрут возвращает 404', async () => {
+  const response = await fetch(base + '/unknown');
+  expect(response.status).toBe(404);
+});
