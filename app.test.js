@@ -16,7 +16,7 @@ afterAll(async () => {
 test('GET / возвращает строку задания', async () => {
   const response = await fetch(base + '/');
   expect(response.status).toBe(200);
-  expect(await response.text()).toBe('CONTROLLED FAILURE');
+  expect(await response.text()).toBe('KT3 App');
 });
 test('GET /health отвечает JSON', async () => {
   const response = await fetch(base + '/health');
